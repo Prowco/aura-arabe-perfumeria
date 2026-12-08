@@ -1,11 +1,36 @@
 {
-  "ultima_sincronizacion": "2026-12-08T03:32:32.927948+00:00",
-  "duracion_segundos": 28.0,
+  "ultima_sincronizacion": "2026-12-08T23:12:24.579983+00:00",
+  "duracion_segundos": 17.1,
   "total_productos": 3064,
   "imagenes_locales_ok": 3064,
   "imagenes_fallidas": 0,
   "nuevos": 0,
-  "cambios_precio": 0,
+  "cambios_precio": 4,
   "eliminados": 0,
-  "detalle_cambios_precio": []
+  "detalle_cambios_precio": [
+    {
+      "id": 1528,
+      "nombre": "Amarige Mujer 100ml Edt Givenchy",
+      "precio_anterior": 31000,
+      "precio_nuevo": 35000
+    },
+    {
+      "id": 3697,
+      "nombre": "Azzaro The Most Wanted Intense Hombre 100ml Edp Azzaro",
+      "precio_anterior": 41000,
+      "precio_nuevo": 45000
+    },
+    {
+      "id": 2325,
+      "nombre": "Jean Paul La Belle Paradise Garden Mujer 100ml Edp Jean Paul Gaultier",
+      "precio_anterior": 52000,
+      "precio_nuevo": 55000
+    },
+    {
+      "id": 9111,
+      "nombre": "Wadi Unisex 100ml Edp Maison Asrar",
+      "precio_anterior": 27000,
+      "precio_nuevo": 37000
+    }
+  ]
 }
