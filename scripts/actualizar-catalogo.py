@@ -34,6 +34,11 @@ except ImportError:
     HAS_PIL = False
 
 BASE_URL = "https://essenzaperfumes.cr"
+# Ajuste competitivo global: todos los perfumes se publican ₡3.000 más baratos
+# que el precio regular de referencia (con un piso de seguridad de ₡1.000).
+DESCUENTO_GLOBAL_CRC = 3000
+PRECIO_MINIMO_CRC = 1000
+
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
     "Accept-Language": "es-CR,es;q=0.9,en;q=0.8",
@@ -234,11 +239,14 @@ def parse_cards_from_html(chunk_html: str) -> list[dict]:
         if precio_regular <= 0:
             continue
 
+        # Aplicar rebaja competitiva global de ₡3.000 sobre el precio regular
+        precio_aura = max(PRECIO_MINIMO_CRC, precio_regular - DESCUENTO_GLOBAL_CRC)
+
         results.append({
             "id": prod_id,
             "slug": slug,
             "nombre": nombre,
-            "precio": precio_regular,
+            "precio": precio_aura,
             "imagen_remota": img_url,
         })
     return results
