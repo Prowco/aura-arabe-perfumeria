@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura Árabe Perfumería | Perfumes Árabes y de Diseñador 100% Originales en Costa Rica</title>
+  <meta
+    name="description"
+    content="Aura Árabe Perfumería en Costa Rica. Perfumes árabes y de diseñador 100% originales. Entrega gratis en zonas seleccionadas de Heredia y envíos por Correos de Costa Rica a todo el país."
+  />
+  <meta name="theme-color" content="#08090d" />
+  <link rel="icon" type="image/png" href="images/brand/favicon.png" />
+  <link rel="apple-touch-icon" href="images/brand/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Barra superior de políticas de envío y pago -->
+  <div class="top-policy-bar">
+    <div class="container top-policy-inner">
+      <span class="top-policy-item">✨ Entrega personal <strong>GRATIS</strong> en zonas de Heredia</span>
+      <span class="top-policy-item">📦 Correos CR a todo el país: <strong>₡3.000</strong></span>
+      <span class="top-policy-item">📲 SINPE Móvil: <strong>8981-7793</strong></span>
+    </div>
+  </div>
+  <div class="cr-ribbon" aria-hidden="true"></div>
+
+  <!-- Navegación principal -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#inicio" class="brand-link" aria-label="Aura Árabe Perfumería Inicio">
+        <img src="images/brand/logo.webp" alt="Logo Aura Árabe Perfumería CR" class="brand-logo" width="46" height="46" />
+        <div class="brand-text">
+          <span class="brand-name">AURA ÁRABE</span>
+          <span class="brand-sub">Perfumería • Costa Rica</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#ofertas" id="nav-offers-link" hidden>Ofertas</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#envios-pago">Envíos y SINPE</a>
+      </nav>
+
+      <a
+        href="https://wa.me/50662882776?text=Hola%20me%20gustar%C3%ADa%20cotizar%20un%20perfume%20o%20hacer%20un%20pedido"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nav-cta"
+      >
+        <span>WhatsApp</span>
+        <span>6288-2776</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero Principal (Estilo Árabe + Orgullo Tico) -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span>🇨🇷 Pura Vida • Esencia Árabe</span>
+            <span>• 100% Originales</span>
+          </div>
+          <h1 class="hero-title">
+            Fragancias que enamoran con el <span>toque Árabe</span> en Costa Rica
+          </h1>
+          <p class="hero-desc">
+            Descubrí nuestra colección exclusiva de perfumería árabe de alta fijación y casas de diseñador 100% originales. Pedí fácil por WhatsApp con entrega gratis en zonas seleccionadas de Heredia y envíos a todo el país.
+          </p>
+          <div class="hero-actions">
+            <a href="#catalogo" class="btn btn-gold">Explorar Catálogo</a>
+            <a
+              href="https://wa.me/50662882776?text=Hola%20me%20gustar%C3%ADa%20cotizar%20un%20perfume%20o%20hacer%20un%20pedido"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-wa"
+            >
+              Cotizar por WhatsApp
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong id="stat-total-products">2,000+</strong>
+              <span>Fragancias disponibles</span>
+            </div>
+            <div class="stat-item">
+              <strong>100%</strong>
+              <span>Originales garantizados</span>
+            </div>
+            <div class="stat-item">
+              <strong>GRATIS</strong>
+              <span>Entrega en Heredia*</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-banner-card">
+            <img
+              src="images/brand/banner.webp"
+              alt="Aura Árabe CR — Perfumería Árabe y de Diseñador en Costa Rica"
+              width="960"
+              height="640"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Dinámica de Ofertas Propias (gestionadas desde /admin.html) -->
+    <section class="offers-section" id="ofertas" hidden>
+      <div class="container">
+        <div class="offers-box">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">🔥 Descuentos Exclusivos</span>
+              <h2 class="section-title">Ofertas de Aura Árabe</h2>
+              <p class="section-subtitle">
+                Promociones especiales seleccionadas directamente por nuestra tienda.
+              </p>
+            </div>
+            <button type="button" class="btn btn-outline" id="btn-view-all-offers">
+              Ver solo ofertas
+            </button>
+          </div>
+          <div class="products-grid" id="offers-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo Completo con Buscador y Filtros -->
+    <section class="catalog-section" id="catalogo">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">✨ Colección Completa</span>
+            <h2 class="section-title">Catálogo de Perfumes</h2>
+            <p class="section-subtitle">
+              Buscá por nombre o marca, filtrá por categoría o presupuesto y pedí directo por WhatsApp.
+            </p>
+          </div>
+        </div>
+
+        <div class="filters-panel">
+          <div class="search-row">
+            <div class="search-input-wrap">
+              <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input
+                type="search"
+                id="search-input"
+                class="search-input"
+                placeholder="Buscar perfume o marca (ej. Lattafa, Yara, Asad, Sauvage, Dior...)"
+                autocomplete="off"
+                aria-label="Buscar perfume por nombre o marca"
+              />
+              <button type="button" id="search-clear" class="search-clear" aria-label="Limpiar búsqueda" hidden>×</button>
+            </div>
+
+            <select id="sort-select" class="select-control" aria-label="Ordenar productos">
+              <option value="featured">Orden: Destacados</option>
+              <option value="price-asc">Precio: Menor a mayor</option>
+              <option value="price-desc">Precio: Mayor a menor</option>
+              <option value="name-asc">Nombre: A - Z</option>
+            </select>
+          </div>
+
+          <!-- Botones rápidos de categoría -->
+          <div class="category-pills" id="category-pills" role="tablist" aria-label="Filtrar por categoría">
+            <button type="button" class="pill-btn active" data-cat="Todos">Todos</button>
+            <button type="button" class="pill-btn pill-offer" data-cat="Ofertas" id="pill-offers" hidden>🔥 Ofertas</button>
+            <button type="button" class="pill-btn" data-cat="Árabes">Árabes</button>
+            <button type="button" class="pill-btn" data-cat="Diseñador">Diseñador</button>
+            <button type="button" class="pill-btn" data-cat="Hombre">Hombre</button>
+            <button type="button" class="pill-btn" data-cat="Mujer">Mujer</button>
+            <button type="button" class="pill-btn" data-cat="Unisex">Unisex</button>
+            <button type="button" class="pill-btn" data-cat="Estuches">Estuches</button>
+            <button type="button" class="pill-btn" data-cat="200ml">200ml</button>
+          </div>
+
+          <!-- Filtros secundarios: Marca y Rango de Precio -->
+          <div class="secondary-filters">
+            <select id="brand-select" class="select-control" aria-label="Filtrar por marca">
+              <option value="">Todas las marcas</option>
+            </select>
+
+            <div class="price-range-group">
+              <input
+                type="number"
+                id="min-price"
+                class="price-input"
+                placeholder="Precio mín. ₡"
+                min="0"
+                step="1000"
+                aria-label="Precio mínimo en colones"
+              />
+              <input
+                type="number"
+                id="max-price"
+                class="price-input"
+                placeholder="Precio máx. ₡"
+                min="0"
+                step="1000"
+                aria-label="Precio máximo en colones"
+              />
+              <button type="button" id="reset-filters" class="btn-reset">Limpiar</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-meta">
+          <div id="results-counter">Cargando catálogo de Aura Árabe...</div>
+          <div id="sync-badge"></div>
+        </div>
+
+        <div class="products-grid" id="products-grid"></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <h3>No encontramos perfumes con esos filtros</h3>
+          <p class="section-subtitle">Probá limpiando los filtros o escribinos por WhatsApp y te ayudamos a conseguirlo.</p>
+          <div style="margin-top: 14px;">
+            <button type="button" class="btn btn-gold" id="empty-reset-btn">Ver todo el catálogo</button>
+          </div>
+        </div>
+
+        <div class="load-more-wrap" id="load-more-wrap" hidden>
+          <button type="button" class="btn btn-outline" id="load-more-btn">Cargar más perfumes</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Condiciones de Entrega, Pago SINPE y Anuncio -->
+    <section class="policies-section" id="envios-pago">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">🇨🇷 Atención Personalizada en Costa Rica</span>
+            <h2 class="section-title">Entregas y Formas de Pago</h2>
+            <p class="section-subtitle">
+              Comprá con total confianza y respaldo. Coordinamos tu entrega de forma rápida y directa por WhatsApp.
+            </p>
+          </div>
+        </div>
+
+        <div class="policies-layout">
+          <div class="policies-grid">
+            <article class="policy-card">
+              <div class="policy-icon" aria-hidden="true">🤝</div>
+              <div>
+                <h3>Entrega Personal GRATIS en Heredia</h3>
+                <p>
+                  Entrega personal <strong>sin costo adicional</strong> en zonas seleccionadas de Heredia. Coordinamos punto y horario por WhatsApp.
+                </p>
+              </div>
+            </article>
+
+            <article class="policy-card">
+              <div class="policy-icon" aria-hidden="true">🛵</div>
+              <div>
+                <h3>Entrega en el resto de la GAM</h3>
+                <p>
+                  Llevamos tu perfume hasta tu casa u oficina en el resto de la Gran Área Metropolitana con un <strong>costo adicional de mensajería</strong>.
+                </p>
+              </div>
+            </article>
+
+            <article class="policy-card">
+              <div class="policy-icon" aria-hidden="true">📦</div>
+              <div>
+                <h3>Envíos a todo Costa Rica</h3>
+                <p>
+                  Enviamos a las 7 provincias por <strong>Correos de Costa Rica</strong> con tarifa fija de <strong>₡3.000</strong> y número de rastreo.
+                </p>
+              </div>
+            </article>
+
+            <article class="policy-card">
+              <div class="policy-icon" aria-hidden="true">📲</div>
+              <div>
+                <h3>Pago por SINPE Móvil</h3>
+                <p>
+                  A nombre de <strong>Wesley Chacón Oconitrillo</strong>. Indicá en el detalle:
+                  <strong>"Perfume" + tu nombre</strong>.
+                </p>
+                <div class="sinpe-highlight">
+                  <span class="sinpe-number">8981-7793</span>
+                  <button type="button" class="copy-sinpe-btn" id="copy-sinpe-btn">Copiar SINPE</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="promo-ad-card">
+            <img
+              src="images/brand/anuncio.webp"
+              alt="Aura Árabe CR — Fragancias que enamoran con el toque Árabe, cotizá al 6288-2776"
+              loading="lazy"
+              width="1024"
+              height="1024"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand-link">
+        <img src="images/brand/logo.webp" alt="Aura Árabe Perfumería" class="brand-logo" width="40" height="40" />
+        <div>
+          <strong style="color: var(--gold-light); font-family: var(--font-display);">Aura Árabe Perfumería</strong>
+          <div style="font-size: 0.78rem;">Tu fragancia, nuestra pasión • Heredia, Costa Rica 🇨🇷</div>
+        </div>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
+        <span>© <span id="year-now">2026</span> Aura Árabe Perfumería</span>
+        <a href="admin.html" class="footer-admin-link" title="Acceso de Administrador">
+          🔒 Admin
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de Detalle de Producto -->
+  <div class="modal-overlay" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Cerrar ventana">×</button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="modal-img" src="" alt="" />
+        </div>
+        <div class="modal-content">
+          <div class="modal-tags" id="modal-tags"></div>
+          <div class="product-brand" id="modal-brand"></div>
+          <h2 class="modal-title" id="modal-title"></h2>
+          <div class="modal-price-box" id="modal-price-box"></div>
+          <p class="modal-desc" id="modal-desc"></p>
+
+          <div class="modal-specs" id="modal-specs"></div>
+
+          <div class="modal-delivery-mini">
+            <strong>Entrega y pago:</strong> GRATIS en zonas de Heredia • Resto GAM con mensajería • Correos CR ₡3.000 • SINPE Móvil <strong>8981-7793</strong> (Wesley Chacón Oconitrillo).
+          </div>
+
+          <a
+            id="modal-wa-btn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-wa"
+            style="width: 100%; margin-top: 4px;"
+          >
+            Pedir por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Botón Flotante General de WhatsApp -->
+  <a
+    href="https://wa.me/50662882776?text=Hola%20me%20gustar%C3%ADa%20cotizar%20un%20perfume%20o%20hacer%20un%20pedido"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="wa-float"
+    aria-label="Cotizar perfume por WhatsApp"
+  >
+    <svg width="24" height="24" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16.002 3C8.832 3 3 8.832 3 16c0 2.29.598 4.525 1.734 6.495L3 29l6.688-1.703A12.94 12.94 0 0 0 16.002 29C23.17 29 29 23.168 29 16S23.17 3 16.002 3zm0 23.62c-2.06 0-4.078-.555-5.838-1.604l-.418-.248-3.968 1.01 1.06-3.867-.273-.434A10.56 10.56 0 0 1 5.38 16c0-5.855 4.766-10.62 10.622-10.62 5.855 0 10.62 4.765 10.62 10.62 0 5.856-4.765 10.62-10.62 10.62zm5.826-7.954c-.32-.16-1.89-.933-2.183-1.04-.293-.106-.506-.16-.72.16-.212.32-.825 1.04-1.012 1.253-.186.213-.373.24-.692.08-.32-.16-1.35-.498-2.572-1.586-.95-.847-1.592-1.894-1.778-2.214-.186-.32-.02-.493.14-.652.144-.143.32-.373.48-.56.16-.186.212-.32.32-.533.106-.213.053-.4-.027-.56-.08-.16-.72-1.733-.986-2.373-.26-.624-.524-.54-.72-.55l-.613-.01c-.213 0-.56.08-.853.4-.293.32-1.12 1.093-1.12 2.667 0 1.573 1.146 3.093 1.306 3.306.16.213 2.256 3.445 5.466 4.83.763.33 1.36.526 1.825.674.767.244 1.465.21 2.016.127.615-.092 1.89-.773 2.157-1.52.266-.746.266-1.386.186-1.52-.08-.133-.293-.213-.612-.373z"/>
+    </svg>
+    <span class="wa-float-label">Pedir por WhatsApp</span>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

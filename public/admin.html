@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel de Administración | Aura Árabe Perfumería</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/png" href="images/brand/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+</head>
+<body>
+  <div class="cr-ribbon" aria-hidden="true"></div>
+
+  <main class="admin-wrap container">
+    <!-- Pantalla de Login -->
+    <section id="login-view" class="admin-login-card">
+      <img src="images/brand/logo.webp" alt="Aura Árabe Perfumería" width="82" height="82" />
+      <h1>Panel de Administración</h1>
+      <p>Iniciá sesión para gestionar tus propias ofertas y descuentos de Aura Árabe Perfumería.</p>
+
+      <form id="login-form">
+        <div class="form-field">
+          <label for="login-user">Usuario</label>
+          <input type="text" id="login-user" class="form-input" value="admin" required autocomplete="username" />
+        </div>
+        <div class="form-field">
+          <label for="login-pass">Contraseña</label>
+          <input type="password" id="login-pass" class="form-input" placeholder="Ingresá tu contraseña" required autocomplete="current-password" />
+        </div>
+        <div class="login-error" id="login-error"></div>
+        <button type="submit" class="btn btn-gold" style="width: 100%;">Ingresar al Panel</button>
+      </form>
+
+      <div style="margin-top: 18px;">
+        <a href="index.html" style="font-size: 0.82rem; color: var(--muted);">← Volver a la tienda</a>
+      </div>
+    </section>
+
+    <!-- Panel Principal (solo visible tras login) -->
+    <section id="dashboard-view" hidden>
+      <div class="admin-topbar">
+        <div class="brand-link">
+          <img src="images/brand/logo.webp" alt="Logo" class="brand-logo" width="46" height="46" />
+          <div class="brand-text">
+            <span class="brand-name">ADMIN • AURA ÁRABE</span>
+            <span class="brand-sub">Gestor de Ofertas Exclusivas</span>
+          </div>
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <a href="index.html" target="_blank" class="btn btn-outline" style="padding: 9px 16px; font-size: 0.82rem;">Ver Tienda ↗</a>
+          <button type="button" id="logout-btn" class="btn-sm danger">Cerrar Sesión</button>
+        </div>
+      </div>
+
+      <!-- Estadísticas -->
+      <div class="admin-stats">
+        <div class="admin-stat-card">
+          <span>Perfumes en Catálogo</span>
+          <strong id="adm-total-products">0</strong>
+        </div>
+        <div class="admin-stat-card">
+          <span>Ofertas Propias Activas</span>
+          <strong id="adm-total-offers">0</strong>
+        </div>
+        <div class="admin-stat-card">
+          <span>Última Sincronización</span>
+          <strong id="adm-last-sync" style="font-size: 1rem;">—</strong>
+        </div>
+        <div class="admin-stat-card">
+          <span>Cambios de Precio Detectados</span>
+          <strong id="adm-price-changes">0</strong>
+        </div>
+      </div>
+
+      <!-- Creador de Ofertas + Lista de Ofertas Activas -->
+      <div class="admin-grid">
+        <!-- Columna izquierda: Buscar perfume y crear/editar oferta -->
+        <div class="admin-panel-box">
+          <h2>1. Elegir Perfume y Crear Oferta</h2>
+          <input
+            type="search"
+            id="adm-search"
+            class="form-input"
+            placeholder="Buscá cualquier perfume por nombre o marca (ej. Yara, Asad, Sauvage)..."
+            autocomplete="off"
+          />
+
+          <div class="search-results-list" id="adm-search-results"></div>
+
+          <div class="offer-editor" id="offer-editor" hidden>
+            <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 14px;">
+              <img id="edit-img" src="" alt="" style="width: 56px; height: 56px; border-radius: 10px; background: #f5f0e6; object-fit: contain; padding: 4px;" />
+              <div>
+                <strong id="edit-name" style="display: block; color: var(--cream);"></strong>
+                <small id="edit-regular" style="color: var(--gold-light);"></small>
+              </div>
+            </div>
+
+            <label style="display: block; font-size: 0.78rem; color: var(--muted); margin-bottom: 6px;">Descuento rápido:</label>
+            <div class="quick-pct-row">
+              <button type="button" class="pct-chip" data-pct="5">-5%</button>
+              <button type="button" class="pct-chip" data-pct="10">-10%</button>
+              <button type="button" class="pct-chip" data-pct="15">-15%</button>
+              <button type="button" class="pct-chip" data-pct="20">-20%</button>
+              <button type="button" class="pct-chip" data-pct="25">-25%</button>
+              <button type="button" class="pct-chip" data-pct="30">-30%</button>
+            </div>
+
+            <div class="two-cols">
+              <div class="form-field">
+                <label for="edit-pct">Descuento (%)</label>
+                <input type="number" id="edit-pct" class="form-input" min="1" max="90" step="1" placeholder="Ej. 15" />
+              </div>
+              <div class="form-field">
+                <label for="edit-price">Precio de Oferta (₡)</label>
+                <input type="number" id="edit-price" class="form-input" min="1000" step="500" placeholder="Ej. 22000" />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="edit-label">Etiqueta visible en la oferta (opcional)</label>
+              <input type="text" id="edit-label" class="form-input" value="Oferta Aura Árabe" maxlength="36" />
+            </div>
+
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              <button type="button" id="save-offer-btn" class="btn btn-gold">Guardar en Ofertas</button>
+              <button type="button" id="cancel-edit-btn" class="btn btn-outline">Cancelar</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna derecha: Ofertas activas -->
+        <div class="admin-panel-box">
+          <h2>2. Ofertas Activas en tu Tienda</h2>
+          <p style="font-size: 0.82rem; color: var(--muted); margin: 0 0 12px;">
+            Todos los perfumes aquí aparecen automáticamente en la sección <strong>"Ofertas de Aura Árabe"</strong> y en el filtro <strong>"🔥 Ofertas"</strong>.
+          </p>
+          <div class="active-offers-list" id="active-offers-list"></div>
+        </div>
+      </div>
+
+      <!-- Publicación de Ofertas -->
+      <div class="publish-box">
+        <h2 style="font-family: var(--font-display); color: var(--gold-light); margin: 0 0 6px;">3. Publicar Cambios en Vivo</h2>
+        <p style="font-size: 0.85rem; color: var(--cream-soft); margin: 0;">
+          Cada cambio se guarda al instante para vista previa en este navegador. Cuando estés listo para que todos tus clientes vean las nuevas ofertas en Internet, elegí una opción:
+        </p>
+
+        <div class="publish-actions">
+          <button type="button" id="publish-github-btn" class="btn btn-gold">🚀 Publicar Directo a la Web (GitHub/Netlify)</button>
+          <button type="button" id="download-json-btn" class="btn btn-outline">⬇️ Descargar ofertas.json</button>
+          <button type="button" id="clear-preview-btn" class="btn-sm">Sincronizar con ofertas del servidor</button>
+        </div>
+
+        <div id="publish-status" class="status-banner"></div>
+
+        <details class="github-settings">
+          <summary style="cursor: pointer; color: var(--gold-light); font-weight: 600; font-size: 0.86rem;">
+            ⚙️ Configurar publicación en 1 clic con GitHub (se configura una sola vez)
+          </summary>
+          <p style="font-size: 0.8rem; color: var(--muted); margin: 8px 0 12px;">
+            Al conectar tu repositorio de GitHub, cada vez que presionés <strong>"Publicar Directo a la Web"</strong>, este panel actualiza <code>public/ofertas.json</code> automáticamente y Netlify republica tu tienda en ~30 segundos (incluso desde tu celular). El token se guarda únicamente en tu navegador.
+          </p>
+          <div class="two-cols">
+            <div class="form-field">
+              <label for="gh-repo">Repositorio (usuario/nombre-repo)</label>
+              <input type="text" id="gh-repo" class="form-input" placeholder="ej. wesleychacon/aura-arabe-perfumeria" />
+            </div>
+            <div class="form-field">
+              <label for="gh-branch">Rama (branch)</label>
+              <input type="text" id="gh-branch" class="form-input" value="main" />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="gh-token">GitHub Personal Access Token (con permiso Contents: Read &amp; Write)</label>
+            <input type="password" id="gh-token" class="form-input" placeholder="github_pat_..." />
+          </div>
+          <button type="button" id="save-gh-btn" class="btn btn-outline" style="padding: 8px 16px; font-size: 0.82rem;">Guardar configuración de GitHub</button>
+        </details>
+
+        <details class="github-settings">
+          <summary style="cursor: pointer; color: var(--muted); font-size: 0.82rem;">
+            🔑 Generar hash para cambiar tu contraseña de administrador
+          </summary>
+          <div style="display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap;">
+            <input type="password" id="new-pass-input" class="form-input" style="max-width: 280px;" placeholder="Nueva contraseña deseada" />
+            <button type="button" id="gen-hash-btn" class="btn-sm">Generar SHA-256</button>
+          </div>
+          <div id="hash-output" style="margin-top: 8px; font-size: 0.78rem; color: var(--gold-light); word-break: break-all;"></div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

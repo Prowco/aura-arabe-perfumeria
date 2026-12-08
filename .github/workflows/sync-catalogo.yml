@@ -1,0 +1,40 @@
+name: Sincronizar Precios Catálogo
+
+on:
+  schedule:
+    # Todos los días a las 6:00 AM hora de Costa Rica (12:00 UTC)
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencias (Pillow para WebP)
+        run: pip install -r scripts/requirements.txt
+
+      - name: Ejecutar detector y sincronizador de precios
+        run: python scripts/actualizar-catalogo.py --workers 16
+
+      - name: Guardar cambios automáticamente (si hubo cambios de precio o productos nuevos)
+        run: |
+          git config user.name "Aura Árabe Sync Bot"
+          git config user.email "sync@auraarabe.cr"
+          git add public/productos.json public/sync-status.json public/images/productos/
+          if ! git diff --cached --quiet; then
+            git commit -m "sync: actualizar precios e inventario del catálogo ($(date +'%Y-%m-%d'))"
+            git push
+          else
+            echo "Sin cambios en precios o catálogo hoy."
+          fi
