@@ -2,8 +2,9 @@ name: Sincronizar Precios Catálogo
 
 on:
   schedule:
-    # Todos los días a las 6:00 AM hora de Costa Rica (12:00 UTC)
-    - cron: '0 12 * * *'
+    # Dos veces por semana (Lunes y Jueves a las 6:00 AM hora de Costa Rica / 12:00 UTC)
+    # Así se mantiene actualizado sin gastar créditos innecesarios en Netlify
+    - cron: '0 12 * * 1,4'
   workflow_dispatch:
 
 permissions:

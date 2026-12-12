@@ -586,35 +586,46 @@ def main():
             p_out["imagen"] = "images/brand/logo.webp"
         productos_publicos.append(p_out)
 
-    # Guardar productos.json
+    # Guardar productos.json y sync-status.json SOLO si hubo cambios reales
+    # (evita commits/deploys innecesarios que consumen créditos en Netlify)
     PUBLIC_DIR.mkdir(parents=True, exist_ok=True)
-    now_iso = datetime.now(timezone.utc).isoformat()
-    payload = {
-        "marca_tienda": "Aura Árabe Perfumería",
-        "moneda": "CRC",
-        "simbolo": "₡",
-        "actualizado": now_iso,
-        "total": len(productos_publicos),
-        "productos": productos_publicos,
-    }
-    PRODUCTOS_JSON.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-
-    # Asegurar ofertas.json (sin tocar las ofertas del admin)
     ensure_default_ofertas()
 
-    # Guardar reporte de sincronización
-    report = {
-        "ultima_sincronizacion": now_iso,
-        "duracion_segundos": round(time.time() - t0, 1),
-        "total_productos": len(productos_publicos),
-        "imagenes_locales_ok": ok_imgs,
-        "imagenes_fallidas": fail_imgs,
-        "nuevos": len(nuevos),
-        "cambios_precio": len(cambios_precio),
-        "eliminados": len(eliminados),
-        "detalle_cambios_precio": cambios_precio[:50],
-    }
-    SYNC_STATUS_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    hubo_cambios = bool(nuevos or cambios_precio or eliminados or not PRODUCTOS_JSON.exists())
+    now_iso = datetime.now(timezone.utc).isoformat()
+
+    if hubo_cambios:
+        payload = {
+            "marca_tienda": "Aura Árabe Perfumería",
+            "moneda": "CRC",
+            "simbolo": "₡",
+            "actualizado": now_iso,
+            "total": len(productos_publicos),
+            "productos": productos_publicos,
+        }
+        PRODUCTOS_JSON.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+        report = {
+            "ultima_sincronizacion": now_iso,
+            "duracion_segundos": round(time.time() - t0, 1),
+            "total_productos": len(productos_publicos),
+            "imagenes_locales_ok": ok_imgs,
+            "imagenes_fallidas": fail_imgs,
+            "nuevos": len(nuevos),
+            "cambios_precio": len(cambios_precio),
+            "eliminados": len(eliminados),
+            "detalle_cambios_precio": cambios_precio[:50],
+        }
+        SYNC_STATUS_JSON.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    else:
+        report = {
+            "duracion_segundos": round(time.time() - t0, 1),
+            "total_productos": len(productos_publicos),
+            "nuevos": 0,
+            "cambios_precio": 0,
+            "eliminados": 0,
+        }
+        print("  [AHORRO] Sin cambios en precios ni productos: no se modifica JSON ni se dispara deploy.")
 
     print("-" * 68)
     print(f"  LISTO en {report['duracion_segundos']}s!")
