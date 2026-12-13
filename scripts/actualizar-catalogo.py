@@ -35,11 +35,11 @@ except ImportError:
 
 BASE_URL = "https://essenzaperfumes.cr"
 # Ajuste competitivo por rango de precio regular de referencia:
-#   - Más de ₡20.000  -> rebaja de ₡3.000
-#   - ₡20.000 o menos -> rebaja de ₡1.500
+#   - Más de ₡20.000  -> rebaja de ₡2.000
+#   - ₡20.000 o menos -> rebaja de ₡1.000
 UMBRAL_PRECIO_CRC = 20000
-DESCUENTO_ALTO_CRC = 3000
-DESCUENTO_BAJO_CRC = 1500
+DESCUENTO_ALTO_CRC = 2000
+DESCUENTO_BAJO_CRC = 1000
 PRECIO_MINIMO_CRC = 1000
 
 HEADERS = {
