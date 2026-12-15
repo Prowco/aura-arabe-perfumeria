@@ -1,312 +1,162 @@
 {
-  "ultima_sincronizacion": "2026-12-13T15:31:16.669727+00:00",
-  "duracion_segundos": 23.1,
+  "ultima_sincronizacion": "2026-12-15T09:56:08.523104+00:00",
+  "duracion_segundos": 22.9,
   "total_productos": 3065,
-  "imagenes_locales_ok": 0,
+  "imagenes_locales_ok": 3065,
   "imagenes_fallidas": 0,
   "nuevos": 0,
-  "cambios_precio": 3065,
+  "cambios_precio": 25,
   "eliminados": 0,
   "detalle_cambios_precio": [
     {
-      "id": 7768,
-      "nombre": "# 4711 Hombre 800ml Edc Maurer And Wirtz",
-      "precio_anterior": 30000,
-      "precio_nuevo": 31000
-    },
-    {
       "id": 8847,
       "nombre": "1 Million Black Hombre 100ml Edp Paco Rabanne",
-      "precio_anterior": 61000,
-      "precio_nuevo": 62000
-    },
-    {
-      "id": 3906,
-      "nombre": "1 Million Elixir Hombre 100ml Edp Paco Rabanne",
-      "precio_anterior": 52000,
+      "precio_anterior": 62000,
       "precio_nuevo": 53000
     },
     {
-      "id": 7935,
-      "nombre": "1 Million Gold Hombre 100ml Edp Paco Rabanne",
-      "precio_anterior": 52000,
-      "precio_nuevo": 53000
+      "id": 33,
+      "nombre": "9 PM Hombre 100ml Edp Afnan",
+      "precio_anterior": 21000,
+      "precio_nuevo": 23000
     },
     {
-      "id": 7936,
-      "nombre": "1 Million Hombre 100ml Edt Paco Rabanne",
-      "precio_anterior": 45000,
-      "precio_nuevo": 46000
-    },
-    {
-      "id": 7937,
-      "nombre": "1 Million Hombre 200ml Edt Paco Rabanne",
-      "precio_anterior": 61000,
-      "precio_nuevo": 62000
-    },
-    {
-      "id": 2,
-      "nombre": "1 Million Night Elixir Hombre 100ml Perfume Paco Rabanne",
-      "precio_anterior": 59000,
-      "precio_nuevo": 60000
-    },
-    {
-      "id": 7940,
-      "nombre": "1 Million Perfume Hombre 100ml Paco Rabanne",
-      "precio_anterior": 54000,
-      "precio_nuevo": 55000
-    },
-    {
-      "id": 3910,
-      "nombre": "1 Million Royal Hombre 100ml Edp Paco Rabanne",
-      "precio_anterior": 49000,
-      "precio_nuevo": 50000
-    },
-    {
-      "id": 3,
-      "nombre": "18 Fuego Hombre 100ml Edt Perry Ellis",
+      "id": 128,
+      "nombre": "Armaf Beach Party Unisex 100ml Edp Armaf",
       "precio_anterior": 24000,
       "precio_nuevo": 25000
     },
     {
-      "id": 4,
-      "nombre": "18 Hombre 100ml Edt Perry Ellis",
-      "precio_anterior": 19000,
-      "precio_nuevo": 20000
-    },
-    {
-      "id": 5,
-      "nombre": "18 Intense Hombre 100ml Edt Perry Ellis",
+      "id": 130,
+      "nombre": "Armaf Club De Nuit Sillage Unisex 105ml Edp Armaf",
       "precio_anterior": 25000,
-      "precio_nuevo": 26000
+      "precio_nuevo": 27000
     },
     {
-      "id": 4290,
-      "nombre": "18 Mujer 100ml Edp Perry Ellis",
-      "precio_anterior": 21000,
-      "precio_nuevo": 22000
-    },
-    {
-      "id": 8301,
-      "nombre": "18 Orchid Mujer 100ml Edp Perry Ellis",
+      "id": 158,
+      "nombre": "Asad Bourbon Hombre 100ml Edp Lattafa",
       "precio_anterior": 22000,
+      "precio_nuevo": 25000
+    },
+    {
+      "id": 263,
+      "nombre": "Boss Bottled Unlimited Hombre 100ml Edt Hugo Boss",
+      "precio_anterior": 28000,
+      "precio_nuevo": 27000
+    },
+    {
+      "id": 1712,
+      "nombre": "Bright Crystal Mujer 90ml Edt Versace",
+      "precio_anterior": 40000,
+      "precio_nuevo": 41000
+    },
+    {
+      "id": 332,
+      "nombre": "Club De Nuit Bling Unisex 100ml Edp Armaf",
+      "precio_anterior": 26000,
+      "precio_nuevo": 28000
+    },
+    {
+      "id": 1879,
+      "nombre": "Dkny Be Delicious Mujer 100ml Edp Donna Karan",
+      "precio_anterior": 32000,
+      "precio_nuevo": 33000
+    },
+    {
+      "id": 4360,
+      "nombre": "Donna Born In Roma Mujer 100ml Edp Valentino",
+      "precio_anterior": 66000,
+      "precio_nuevo": 70000
+    },
+    {
+      "id": 3971,
+      "nombre": "Eros Hombre 100ml Edt Versace",
+      "precio_anterior": 36000,
+      "precio_nuevo": 37000
+    },
+    {
+      "id": 4595,
+      "nombre": "Estuche Armaf Tag Her Mujer 4pzs 100ml Edt + Crema Splash + Desodorante",
+      "precio_anterior": 26000,
+      "precio_nuevo": 28000
+    },
+    {
+      "id": 7344,
+      "nombre": "Estuche Lattafa Yara Mujer 2pzs 100ml C/u Yara + Yara Candy",
+      "precio_anterior": 27000,
+      "precio_nuevo": 30000
+    },
+    {
+      "id": 7277,
+      "nombre": "Green Tea Tropical Mujer 100ml Edt Elizabeth Arden",
+      "precio_anterior": 18000,
+      "precio_nuevo": 15000
+    },
+    {
+      "id": 2223,
+      "nombre": "Halloween Fresia Mujer 100ml Edt Jesus Del Pozo",
+      "precio_anterior": 21000,
       "precio_nuevo": 23000
     },
     {
-      "id": 1429,
-      "nombre": "18 Sensual Mujer 100ml Edp Perry Ellis",
-      "precio_anterior": 21000,
-      "precio_nuevo": 22000
+      "id": 2237,
+      "nombre": "Hawas Diva Mujer 100ml Edp Rasasi",
+      "precio_anterior": 31000,
+      "precio_nuevo": 28000
     },
     {
-      "id": 7,
-      "nombre": "212 Heroes Forever Young Hombre 90ml Edt Carolina Herrera",
-      "precio_anterior": 46000,
-      "precio_nuevo": 47000
+      "id": 2312,
+      "nombre": "Issey Miyake Mujer 100ml Edt Issey Miyake",
+      "precio_anterior": 30000,
+      "precio_nuevo": 32000
     },
     {
-      "id": 1430,
-      "nombre": "212 Heroes Forever Young Mujer 80ml Edt Carolina Herrera",
-      "precio_anterior": 49000,
-      "precio_nuevo": 50000
+      "id": 2446,
+      "nombre": "Light Blue Summer Vibes Mujer 100ml Edt Dolce & Gabbana",
+      "precio_anterior": 31000,
+      "precio_nuevo": 36000
     },
     {
-      "id": 8,
-      "nombre": "212 Heroes Mtv Hombre 90ml Edt Carolina Herrera",
-      "precio_anterior": 49000,
-      "precio_nuevo": 50000
+      "id": 2548,
+      "nombre": "Mood Blush Mujer 100ml Edp Ariana Grande",
+      "precio_anterior": 30000,
+      "precio_nuevo": 35000
     },
     {
-      "id": 9,
-      "nombre": "212 Hombre 100ml Edt Carolina Herrera",
-      "precio_anterior": 41000,
-      "precio_nuevo": 42000
+      "id": 936,
+      "nombre": "Moschino Toy Boy Hombre 100ml Edp Moschino",
+      "precio_anterior": 29000,
+      "precio_nuevo": 30000
     },
     {
-      "id": 10,
-      "nombre": "212 Hombre 200ml Edt Carolina Herrera",
-      "precio_anterior": 55000,
-      "precio_nuevo": 56000
+      "id": 8961,
+      "nombre": "My Devotion Mujer 100ml Edp Dolce & Gabbana",
+      "precio_anterior": 38000,
+      "precio_nuevo": 40000
     },
     {
-      "id": 8786,
-      "nombre": "212 Hombre Perfume 100ml Carolina Herrera",
-      "precio_anterior": 56000,
-      "precio_nuevo": 57000
-    },
-    {
-      "id": 8787,
-      "nombre": "212 Mtv Hombre 100ml Edt Carolina Herrera",
-      "precio_anterior": 52000,
-      "precio_nuevo": 53000
-    },
-    {
-      "id": 1431,
-      "nombre": "212 Mujer 100ml Edt Carolina Herrera",
-      "precio_anterior": 44000,
-      "precio_nuevo": 45000
-    },
-    {
-      "id": 11,
-      "nombre": "212 Sexy Hombre 100ml Edt Carolina Herrera",
-      "precio_anterior": 33000,
-      "precio_nuevo": 34000
-    },
-    {
-      "id": 1432,
-      "nombre": "212 Sexy Mujer 100ml Edp Carolina Herrera",
-      "precio_anterior": 46000,
-      "precio_nuevo": 47000
-    },
-    {
-      "id": 12,
-      "nombre": "212 Vip Black 200ml Edp Hombre Carolina Herrera",
-      "precio_anterior": 66000,
-      "precio_nuevo": 67000
-    },
-    {
-      "id": 13,
-      "nombre": "212 Vip Black Elixir Hombre 100ml Edp Carolina Herrera",
-      "precio_anterior": 46000,
-      "precio_nuevo": 47000
-    },
-    {
-      "id": 14,
-      "nombre": "212 Vip Black Hombre 100ml Edp Carolina Herrera",
-      "precio_anterior": 45000,
-      "precio_nuevo": 46000
-    },
-    {
-      "id": 7058,
-      "nombre": "212 Vip Black I Love Ny Edicion Limitada Hombre 100ml Edp Carolina Herrera",
+      "id": 2654,
+      "nombre": "Omnia Crystalline Mujer 100ml Edt Bvlgari",
       "precio_anterior": 47000,
       "precio_nuevo": 48000
     },
     {
-      "id": 15,
-      "nombre": "212 Vip Black Mtv Hombre 100ml Edp Carolina Herrera",
-      "precio_anterior": 46000,
-      "precio_nuevo": 47000
+      "id": 4252,
+      "nombre": "Perfect Elixir Mujer 100ml Edp Marc Jacobs",
+      "precio_anterior": 50000,
+      "precio_nuevo": 57000
     },
     {
-      "id": 7059,
-      "nombre": "212 Vip Black Red Hombre 100ml Edt Carolina Herrera",
-      "precio_anterior": 52000,
-      "precio_nuevo": 53000
+      "id": 9105,
+      "nombre": "Rayhaan Obsidian Hombre 100ml Edp Rayhaan",
+      "precio_anterior": 23000,
+      "precio_nuevo": 24000
     },
     {
-      "id": 7060,
-      "nombre": "212 Vip Black Smiley Hombre 100ml Edp Carolina Herrera",
-      "precio_anterior": 43000,
-      "precio_nuevo": 44000
-    },
-    {
-      "id": 16,
-      "nombre": "212 Vip Hombre 100ml Edt Carolina Herrera",
-      "precio_anterior": 41000,
-      "precio_nuevo": 42000
-    },
-    {
-      "id": 17,
-      "nombre": "212 Vip Hombre 200ml Edt Carolina Herrera",
-      "precio_anterior": 57000,
-      "precio_nuevo": 58000
-    },
-    {
-      "id": 8529,
-      "nombre": "212 Vip Mujer 125ml Edp Carolina Herrera",
-      "precio_anterior": 49000,
-      "precio_nuevo": 50000
-    },
-    {
-      "id": 1433,
-      "nombre": "212 Vip Mujer 80ml Edp Carolina Herrera",
-      "precio_anterior": 49000,
-      "precio_nuevo": 50000
-    },
-    {
-      "id": 1434,
-      "nombre": "212 Vip Rose Elixir Mujer 80ml Edp Carolina Herrera",
-      "precio_anterior": 53000,
-      "precio_nuevo": 54000
-    },
-    {
-      "id": 4070,
-      "nombre": "212 Vip Rose Mujer 125ml Edp Carolina Herrera",
-      "precio_anterior": 53000,
-      "precio_nuevo": 54000
-    },
-    {
-      "id": 1436,
-      "nombre": "212 Vip Rose Mujer 80ml Edp Carolina Herrera",
-      "precio_anterior": 49000,
-      "precio_nuevo": 50000
-    },
-    {
-      "id": 1438,
-      "nombre": "212 Vip Rose Smiley Mujer 80ml Edp Carolina Herrera",
-      "precio_anterior": 46000,
-      "precio_nuevo": 47000
-    },
-    {
-      "id": 8789,
-      "nombre": "212 Vip Wild Party Hombre 100ml Edt Carolina Herrera",
-      "precio_anterior": 45000,
-      "precio_nuevo": 46000
-    },
-    {
-      "id": 18,
-      "nombre": "212 Vip Wins Hombre 100ml Edp Carolina Herrera",
-      "precio_anterior": 51000,
-      "precio_nuevo": 52000
-    },
-    {
-      "id": 1439,
-      "nombre": "212 Vip Wins Mujer 80ml Edp Carolina Herrera",
-      "precio_anterior": 46000,
-      "precio_nuevo": 47000
-    },
-    {
-      "id": 8865,
-      "nombre": "24 Carat White Gold Unisex 100ml Edp Lattafa",
-      "precio_anterior": 19000,
-      "precio_nuevo": 20000
-    },
-    {
-      "id": 19,
-      "nombre": "273 Rodeo Drive Hombre 75ml Edt Fred Hayman",
-      "precio_anterior": 18500,
-      "precio_nuevo": 19000
-    },
-    {
-      "id": 1440,
-      "nombre": "273 Rodeo Drive Mujer 100ml Edt Fred Hayman",
-      "precio_anterior": 21000,
-      "precio_nuevo": 22000
-    },
-    {
-      "id": 20,
-      "nombre": "360 Black Hombre 100ml Edt Perry Ellis",
-      "precio_anterior": 19000,
-      "precio_nuevo": 20000
-    },
-    {
-      "id": 21,
-      "nombre": "360 Collection Hombre 100ml Edt Perry Ellis",
-      "precio_anterior": 24000,
-      "precio_nuevo": 25000
-    },
-    {
-      "id": 3918,
-      "nombre": "360 Collection Magnetic Blue Hombre 100ml Edt Perry Ellis",
-      "precio_anterior": 24000,
-      "precio_nuevo": 25000
-    },
-    {
-      "id": 8026,
-      "nombre": "360 Collection Magnetic Pink Mujer 100ml Edp Perry Ellis",
-      "precio_anterior": 24000,
-      "precio_nuevo": 25000
+      "id": 3002,
+      "nombre": "Sunflowers Mujer 100ml Edt Elizabeth Arden",
+      "precio_anterior": 11000,
+      "precio_nuevo": 15000
     }
   ]
 }
