@@ -1,162 +1,84 @@
 {
-  "ultima_sincronizacion": "2026-12-15T09:56:08.523104+00:00",
-  "duracion_segundos": 22.9,
-  "total_productos": 3065,
-  "imagenes_locales_ok": 3065,
+  "ultima_sincronizacion": "2026-12-17T17:51:09.736620+00:00",
+  "duracion_segundos": 22.2,
+  "total_productos": 3083,
+  "imagenes_locales_ok": 3083,
   "imagenes_fallidas": 0,
-  "nuevos": 0,
-  "cambios_precio": 25,
+  "nuevos": 18,
+  "cambios_precio": 12,
   "eliminados": 0,
   "detalle_cambios_precio": [
     {
-      "id": 8847,
-      "nombre": "1 Million Black Hombre 100ml Edp Paco Rabanne",
-      "precio_anterior": 62000,
-      "precio_nuevo": 53000
+      "id": 1431,
+      "nombre": "212 Mujer 100ml Edt Carolina Herrera",
+      "precio_anterior": 45000,
+      "precio_nuevo": 50000
     },
     {
-      "id": 33,
-      "nombre": "9 PM Hombre 100ml Edp Afnan",
-      "precio_anterior": 21000,
-      "precio_nuevo": 23000
+      "id": 63,
+      "nombre": "Ajayeb Dubai Unisex 100ml Edp Lattafa",
+      "precio_anterior": 20000,
+      "precio_nuevo": 21000
     },
     {
-      "id": 128,
-      "nombre": "Armaf Beach Party Unisex 100ml Edp Armaf",
-      "precio_anterior": 24000,
-      "precio_nuevo": 25000
-    },
-    {
-      "id": 130,
-      "nombre": "Armaf Club De Nuit Sillage Unisex 105ml Edp Armaf",
-      "precio_anterior": 25000,
-      "precio_nuevo": 27000
-    },
-    {
-      "id": 158,
-      "nombre": "Asad Bourbon Hombre 100ml Edp Lattafa",
-      "precio_anterior": 22000,
-      "precio_nuevo": 25000
-    },
-    {
-      "id": 263,
-      "nombre": "Boss Bottled Unlimited Hombre 100ml Edt Hugo Boss",
-      "precio_anterior": 28000,
-      "precio_nuevo": 27000
-    },
-    {
-      "id": 1712,
-      "nombre": "Bright Crystal Mujer 90ml Edt Versace",
-      "precio_anterior": 40000,
-      "precio_nuevo": 41000
-    },
-    {
-      "id": 332,
-      "nombre": "Club De Nuit Bling Unisex 100ml Edp Armaf",
-      "precio_anterior": 26000,
-      "precio_nuevo": 28000
-    },
-    {
-      "id": 1879,
-      "nombre": "Dkny Be Delicious Mujer 100ml Edp Donna Karan",
-      "precio_anterior": 32000,
+      "id": 8262,
+      "nombre": "Estuche Orientica Amber Noir 4pzs 100ml Edp + 7.5ml Edp + 2 X 10ml edp",
+      "precio_anterior": 50000,
       "precio_nuevo": 33000
     },
     {
-      "id": 4360,
-      "nombre": "Donna Born In Roma Mujer 100ml Edp Valentino",
-      "precio_anterior": 66000,
-      "precio_nuevo": 70000
+      "id": 9206,
+      "nombre": "Gio Profondo Hombre 100ml Edp Armani",
+      "precio_anterior": 63000,
+      "precio_nuevo": 65000
     },
     {
-      "id": 3971,
-      "nombre": "Eros Hombre 100ml Edt Versace",
-      "precio_anterior": 36000,
-      "precio_nuevo": 37000
+      "id": 2162,
+      "nombre": "Good Girl Blush Mujer 80ml Edp Carolina Herrera",
+      "precio_anterior": 56000,
+      "precio_nuevo": 62000
     },
     {
-      "id": 4595,
-      "nombre": "Estuche Armaf Tag Her Mujer 4pzs 100ml Edt + Crema Splash + Desodorante",
-      "precio_anterior": 26000,
+      "id": 4077,
+      "nombre": "Good Girl Negra Mujer 80ml Edp Carolina Herrera",
+      "precio_anterior": 56000,
+      "precio_nuevo": 53000
+    },
+    {
+      "id": 691,
+      "nombre": "Hawas Elixir Hombre 100ml Edp Rasasi",
+      "precio_anterior": 27000,
       "precio_nuevo": 28000
     },
     {
-      "id": 7344,
-      "nombre": "Estuche Lattafa Yara Mujer 2pzs 100ml C/u Yara + Yara Candy",
-      "precio_anterior": 27000,
-      "precio_nuevo": 30000
+      "id": 9187,
+      "nombre": "Hawas Ice Freeze Hombre 100ml Edp Rasasi",
+      "precio_anterior": 38000,
+      "precio_nuevo": 33000
     },
     {
-      "id": 7277,
-      "nombre": "Green Tea Tropical Mujer 100ml Edt Elizabeth Arden",
-      "precio_anterior": 18000,
-      "precio_nuevo": 15000
+      "id": 3901,
+      "nombre": "Invictus Victory Elixir Intense Hombre 100ml Edp Paco Rabanne",
+      "precio_anterior": 60000,
+      "precio_nuevo": 64000
     },
     {
-      "id": 2223,
-      "nombre": "Halloween Fresia Mujer 100ml Edt Jesus Del Pozo",
+      "id": 788,
+      "nombre": "Khamrah Unisex 100ml Edp Lattafa",
       "precio_anterior": 21000,
       "precio_nuevo": 23000
     },
     {
-      "id": 2237,
-      "nombre": "Hawas Diva Mujer 100ml Edp Rasasi",
-      "precio_anterior": 31000,
-      "precio_nuevo": 28000
+      "id": 4702,
+      "nombre": "Odyssey Artisto Red Edition Unisex 100ml Edp Armaf",
+      "precio_anterior": 19000,
+      "precio_nuevo": 21000
     },
     {
-      "id": 2312,
-      "nombre": "Issey Miyake Mujer 100ml Edt Issey Miyake",
-      "precio_anterior": 30000,
-      "precio_nuevo": 32000
-    },
-    {
-      "id": 2446,
-      "nombre": "Light Blue Summer Vibes Mujer 100ml Edt Dolce & Gabbana",
-      "precio_anterior": 31000,
-      "precio_nuevo": 36000
-    },
-    {
-      "id": 2548,
-      "nombre": "Mood Blush Mujer 100ml Edp Ariana Grande",
-      "precio_anterior": 30000,
-      "precio_nuevo": 35000
-    },
-    {
-      "id": 936,
-      "nombre": "Moschino Toy Boy Hombre 100ml Edp Moschino",
+      "id": 1318,
+      "nombre": "Tommy Impact Hombre 100ml Edt Tommy Hilfiger",
       "precio_anterior": 29000,
       "precio_nuevo": 30000
-    },
-    {
-      "id": 8961,
-      "nombre": "My Devotion Mujer 100ml Edp Dolce & Gabbana",
-      "precio_anterior": 38000,
-      "precio_nuevo": 40000
-    },
-    {
-      "id": 2654,
-      "nombre": "Omnia Crystalline Mujer 100ml Edt Bvlgari",
-      "precio_anterior": 47000,
-      "precio_nuevo": 48000
-    },
-    {
-      "id": 4252,
-      "nombre": "Perfect Elixir Mujer 100ml Edp Marc Jacobs",
-      "precio_anterior": 50000,
-      "precio_nuevo": 57000
-    },
-    {
-      "id": 9105,
-      "nombre": "Rayhaan Obsidian Hombre 100ml Edp Rayhaan",
-      "precio_anterior": 23000,
-      "precio_nuevo": 24000
-    },
-    {
-      "id": 3002,
-      "nombre": "Sunflowers Mujer 100ml Edt Elizabeth Arden",
-      "precio_anterior": 11000,
-      "precio_nuevo": 15000
     }
   ]
 }
